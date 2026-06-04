@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project module 1</title>
+    <meta name="description"
+        content="Portfolio personal de Kamilo Alomías. Design Engineer en formación aprendiendo HTML y CSS.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <!--Geist Google Font-->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+
+    <!--Google icons-->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+    <!--Style sheet-->
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+    <!-- Header con navegación -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__brand">
+                <p class="header__name">Kamilo <strong>Alomías</strong></p>
+                <div class="header__tagline">
+                    <div></div>
+
+                    <p>
+                        Design Engineer <span>in training</span>
+                </div>
+                </p>
+
+            </div>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#inicio" class="nav__link nav__link--active">Inicio</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#sobre-mi" class="nav__link">Sobre mí</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#proyectos" class="nav__link">Proyectos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#habilidades" class="nav__link">Habilidades</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contacto" class="nav__link">Contacto</a>
+                    </li>
+                </ul>
+                <span class="material-symbols-outlined menu-icon">
+                    menu
+                </span>
+
+
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero" id="inicio">
+            <div class="hero__container">
+                <h2 class="hero__title">Hi! My name is Kamilo <span>Alomías</span></h2>
+                <p class="hero__subtitle">I'm a <span>Senior Product Designer</span> transitioning to <span>Design
+                        Engineer<i>;</i></span></p>
+                <p class="hero__description">
+                    Currently I'm learning <span class="span__accent html__accent">HTML</span> and <span
+                        class="span__accent css__accent">CSS</span> for creating delightful functional websites and web
+                    applications. My passion: transform simple ideas into amazing experiences.
+                </p>
+
+                <div class="hero__actions">
+                    <a href="#proyectos" class="button button--primary">View my projects</a>
+                    <a href="#contacto" class="button button--secondary">Get in touch</a>
+                </div>
+
+                <div class="hero__stats">
+                    <div class="stat">
+                        <span class="stat__number">6+</span>
+                        <span class="stat__label">Learning months </span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">5</span>
+                        <span class="stat__label">Completed projects</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number">3</span>
+                        <span class="stat__label">Tecnologies</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Mí -->
+        <section class="about" id="sobre-mi">
+            <div class="about__container">
+                <h2 class="about__title">My web development journey</h2>
+
+                <p class="about__intro">
+                    I'm <strong>Multimedia Engineer</strong>,
+                    currently reinforcing my <span class="span__accent html__accent html__accent--dark">HTML</span>,
+                    <span class="span__accent css__accent css__accent--dark">CSS</span> and <span
+                        class="span__accent react__accent react__accent--dark">React JS</span> knowledge for creating
+                    awesome websites.
+                </p>
+
+                <p class="about__text">
+                    I'm passionate about design and technology, every day I discover new ways to improve my skills and
+                    build better experiences.
+                </p>
+
+                <blockquote class="quote">
+                    <p class="quote__text">
+                        "Good design is obvious. Great design is transparent.
+                        My goal is to create websites that are both beautiful and functional."
+                    </p>
+                    <cite class="quote__author">— My learning philosophy</cite>
+                </blockquote>
+
+                <div class="values">
+                    <h3 class="values__title">Mis Valores</h3>
+                    <ul class="values__list">
+                        <li class="values__item">
+                            <span class="values__icon">🎯</span>
+                            <strong>Dedication:</strong>
+                            <span>Committed to my daily learning</span>
+                        </li>
+                        <li class="values__item">
+                            <span class="values__icon">📚</span>
+                            <strong>Curiosity:</strong>
+                            <span>Always exploring new technologies</span>
+                        </li>
+                        <li class="values__item">
+                            <span class="values__icon">🤝</span>
+                            <strong>Community:</strong>
+                            <span>Learning and sharing with others</span>
+                        </li>
+                        <li class="values__item">
+                            <span class="values__icon">💡</span>
+                            <strong>Creativity:</strong>
+                            <span>Seeking innovative solutions</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos -->
+        <section class="projects" id="proyectos">
+            <div class="projects__container">
+                <h2 class="projects__title">My practice projects</h2>
+                <p class="projects__description">
+                    Each project represents my progress in learning web development. From simple pages to this complete
+                    portfolio.
+                </p>
+
+                <div class="projects__grid">
+
+                    <article class="project project--newest">
+                        <div class="project__header">
+                            <h3 class="project__title">Página de Blog</h3>
+
+                            <span class="project__badge project__badge--newest">
+                                Más reciente
+                            </span>
+                        </div>
+
+                        <p class="project__description">
+                            Un blog simple donde practico la tipografía web y la
+                            organización de contenido. Enfocado en la legibilidad
+                            y la experiencia de lectura.
+                        </p>
+
+                        <h4 class="project__subtitle">Enfoque:</h4>
+                        <ul class="project__learnings">
+                            <li>Tipografía legible</li>
+                            <li>Espaciado correcto</li>
+                            <li>Jerarquía visual</li>
+                            <li>Colores accesibles</li>
+                            <li>Layout de contenido</li>
+                        </ul>
+
+                        <div class="project__technologies">
+                            <span class="tag tag--html">HTML5</span>
+                            <span class="tag tag--CSS">CSS3</span>
+                            <span class="tag">Tipografía</span>
+                        </div>
+
+                        <div class="project__links">
+                            <a href="#" class="project__link">Ver proyecto</a>
+                            <a href="#" class="project__link">Ver código</a>
+                        </div>
+                    </article>
+
+                    <article class="project project--featured">
+
+                        <div class="project__header">
+                            <h3 class="project__title">Portfolio Personal</h3>
+
+                            <span class="project__badge project__badge--featured">
+                                Destacado
+                            </span>
+                        </div>
+
+                        <p class="project__description">
+                            Este mismo portfolio que estás viendo. Mi proyecto más
+                            completo donde aplico todo lo aprendido en HTML y CSS.
+                        </p>
+
+                        <h4 class="project__subtitle">Características:</h4>
+                        <ul class="project__learnings">
+                            <li>HTML semántico y accesible</li>
+                            <li>CSS moderno y organizado</li>
+                            <li>Diseño responsivo</li>
+                            <li>Metodología BEM</li>
+                            <li>Optimización de rendimiento</li>
+                        </ul>
+
+                        <div class="project__technologies">
+                            <span class="tag tag--html">HTML5</span>
+                            <span class="tag tag--CSS">CSS3</span>
+                            <span class="tag">BEM</span>
+                        </div>
+
+                        <div class="project__links">
+                            <a href="#" class="project__link">Ver proyecto</a>
+                            <a href="#" class="project__link">Ver código</a>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <div class="project__header">
+                            <h3 class="project__title">My first website</h3>
+                        </div>
+
+                        <p class="project__description">
+                            My first complete project using HTML and CSS. A simple but well-structured page where I
+                            applied the basic concepts I've learned.
+                        </p>
+
+                        <h4 class="project__subtitle">What I learned:</h4>
+                        <ul class="project__learnings">
+                            <li>HTML semantic structureL</li>
+                            <li>Box model and basic layout</li>
+                            <li>Fundamental CSS styles</li>
+                            <li>Basic accessibility principles</li>
+                            <li>Introduction to responsive design</li>
+                        </ul>
+
+                        <div class="project__technologies">
+                            <span class="tag tag--html">HTML5</span>
+                            <span class="tag tag--CSS">CSS3</span>
+                        </div>
+
+                        <div class="project__links">
+                            <a href="#" class="project__link">Ver proyecto</a>
+                            <a href="#" class="project__link">Ver código</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section class="skills" id="habilidades">
+            <div class="skills__container">
+                <h2 class="skills__title">Mis Habilidades</h2>
+
+                <h3 class="skills__subtitle">Tecnologías que estoy aprendiendo</h3>
+
+                <div class="skills__list">
+                    <div class="skill">
+                        <h4 class="skill__name">HTML5 & Semántica</h4>
+                        <div class="skill__bar">
+                            <div class="skill__progress skill__progress--html">
+                                <span class="skill__percentage">75%</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+                        <h4 class="skill__name">CSS3 & Diseño</h4>
+                        <div class="skill__bar">
+                            <div class="skill__progress skill__progress--css">
+                                <span class="skill__percentage">60%</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="skill">
+                        <h4 class="skill__name">JavaScript (Comenzando)</h4>
+                        <div class="skill__bar">
+                            <div class="skill__progress skill__progress--js">
+                                <span class="skill__percentage">20%</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="learning">
+                    <h3 class="learning__title">Actualmente aprendiendo:</h3>
+                    <ul class="learning__list">
+
+                        <li class="learning__item flexbox">
+                            <img src="./assets/grid.svg" alt="" class="learning__item-img">
+                            <p>Flexbox y Grid Layout</p>
+
+                        <li class="learning__item responsive">
+                            <img src="./assets/responsive.svg" alt="" class="learning__item-img">
+                            <p>Diseño Responsive</p>
+                        </li>
+
+                        </li>
+
+                        <li class="learning__item animations">
+                            <img src="./assets/css-animation.svg" alt="" class="learning__item-img">
+                            <p>Animaciones CSS</p>
+                        </li>
+
+
+                        <li class="learning__item a11y">
+                            <img src="./assets/accesibilidad.svg" alt="" class="learning__item-img">
+                            <p>Accesibilidad Web</p>
+                        </li>
+
+                        <li class="learning__item best-practices">
+                            <img src="./assets/best-practices.svg" alt="" class="learning__item-img">
+                            <p>Mejores prácticas</p>
+                        </li>
+
+
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section class="contact" id="contacto">
+            <div class="contact__container">
+                <h2 class="contact__title">¿Te gustaría conectar?</h2>
+                <p class="contact__description">
+                    Siempre estoy buscando aprender de otros desarrolladores,
+                    compartir experiencias y tal vez colaborar en proyectos
+                    interesantes.
+                </p>
+
+                <div class="contact__methods">
+                    <a class="contact__method" href="mailto:diego@ejemplo.com">
+                        <img src="./assets/google-gmail.svg" alt="" class="contact__image">
+
+                        <h3 class="contact__method-title">Email</h3>
+
+                        <img src="./assets/fa-arrow-up-right-from-square.svg" alt="redirect-icon" class="redirect-icon">
+                    </a>
+
+                    <a class="contact__method" href="https://github.com/diegodegranda" target="_blank">
+
+                        <img src="./assets/github.svg" alt="" class="contact__image">
+
+                        <h3 class="contact__method-title">GitHub</h3>
+
+                        <img src="./assets/fa-arrow-up-right-from-square.svg" alt="redirect-icon" class="redirect-icon">
+                    </a>
+
+                    <a class="contact__method" href="https://linkedin.com/in/kastalco" target="_blank">
+
+                        <img src="./assets/linkedin.svg" alt="" class="contact__image">
+
+                        <h3 class="contact__method-title">LinkedIn</h3>
+
+                        <img src="./assets/fa-arrow-up-right-from-square.svg" alt="redirect-icon" class="redirect-icon">
+                    </a>
+                </div>
+
+                <a href="#" class="button button--primary button--large">
+                    📄 Descargar CV (PDF)
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <nav class="footer__nav">
+                <a href="#inicio" class="footer__link">Inicio</a>
+                <a href="#sobre-mi" class="footer__link">Sobre mí</a>
+                <a href="#proyectos" class="footer__link">Proyectos</a>
+                <a href="#habilidades" class="footer__link">Habilidades</a>
+                <a href="#contacto" class="footer__link">Contacto</a>
+            </nav>
+
+            <p class="footer__copyright">
+                © 2026 Kamilo Alomías - Portfolio
+            </p>
+
+            <p class="footer__credits">
+                Designed and development with ❤️ while reinforcing my HTML y CSS skills.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>
